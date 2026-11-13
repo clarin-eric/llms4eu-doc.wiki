@@ -1,0 +1,38 @@
+# Introduction
+
+For LLMs4EU WP2's dashboard the was question was raised how to get access to the details on size per dataset in a CLARIN repository.
+
+# Solution via VLO API
+
+(add details)
+
+# Solution via DSpace API
+Example query to select all items with the metadata field local.lds.export  and the value yes :
+
+```
+https://dspace.clarin-dev.eu/repository/server/api/discover/search/objects?dsoType=item&query=local.lds.export:yes
+````
+
+To get a json array with all search hits: jq '._embedded.searchResult._embedded.objects'
+For each search hit you can find all metadata under: ._embedded.indexableObject.metadata
+
+So a jq command to get the fields id, name and local.size.info from all search hits would then be: 
+
+```
+jq '._embedded.searchResult._embedded.objects[] | ._embedded.indexableObject | {"id": .id, "name": .name, "size": .metadata["local.size.info"]}'
+```
+
+
+Combined with the curl call you get:
+
+```
+curl https://dspace.clarin-dev.eu/repository/server/api/discover/search/objects\?dsoType\=item\&query\=local.lds.export:yes | jq '._embedded.searchResult._embedded.objects[] | ._embedded.indexableObject | {"id": .id, "name": .name, "size": .metadata["local.size.info"]}'
+```
+
+For now this is only working for our test repository (dspace.clarin-dev.eu) because we added this local.lds.export field to the dSpace metadata schema.
+
+Example for the UFAL repo (not filtered on local.lds.export)
+
+```
+curl https://lindat.mff.cuni.cz/repository/server/api/discover/search/objects\?dsoType\=item | jq '._embedded.searchResult._embedded.objects[] | ._embedded.indexableObject | {"id": .id, "name": .name, "size": .metadata["local.size.info"]}'
+```
