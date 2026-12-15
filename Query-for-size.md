@@ -36,3 +36,11 @@ Example for the UFAL repo (not filtered on local.lds.export)
 ```
 curl https://lindat.mff.cuni.cz/repository/server/api/discover/search/objects\?dsoType\=item | jq '._embedded.searchResult._embedded.objects[] | ._embedded.indexableObject | {"id": .id, "name": .name, "size": .metadata["local.size.info"]}'
 ```
+
+## Relevant CLARIN-DSpace repositories (in the LLMS4EU context)
+
+* LINDAT-CLARIAH/CZ: https://lindat.mff.cuni.cz/repository/home
+* CLARIN-PL: https://clarin-pl.eu/dspace/home
+* ILC4CLARIN: https://dspace-clarin-it.ilc.cnr.it/
+* CLARIN-HR: https://repository.clarin.hr/home
+* CLARIN.SI: (still on v5): https://www.clarin.si/repository/xmlui/
