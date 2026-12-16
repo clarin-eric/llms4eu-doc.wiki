@@ -60,11 +60,16 @@ curl https://lindat.mff.cuni.cz/repository/server/api/discover/search/objects\?d
 
 * [LINDAT-CLARIAH/CZ](https://lindat.mff.cuni.cz/repository/home)
   * API: https://lindat.mff.cuni.cz/repository/server/api
+  * OAI-PMH: https://lindat.mff.cuni.cz/repository/server/oai/request?verb=ListIdentifiers&metadataPrefix=oai_dc
 * [CLARIN-PL](https://clarin-pl.eu/dspace/home): 
-  * API: https://clarin-pl.eu/dspace/home
+  * API: https://clarin-pl.eu/dspace/server/api
+  * OAI-PMH: https://clarin-pl.eu/dspace/server/oai/request?verb=ListIdentifiers&metadataPrefix=oai_dc
 * [ILC4CLARIN](https://dspace-clarin-it.ilc.cnr.it/home)
   * API: https://dspace-clarin-it.ilc.cnr.it/server/api
+  * OAI-PMH: https://dspace-clarin-it.ilc.cnr.it/server/oai/request?verb=ListIdentifiers&metadataPrefix=oai_dc
 * [CLARIN-HR](https://repository.clarin.hr/home)
   * API: https://repository.clarin.hr/server/api
+  * OAI-PMH: https://repository.clarin.hr/server/oai/request?verb=ListIdentifiers&metadataPrefix=oai_dc
 * [CLARIN.SI](https://www.clarin.si/repository/xmlui/)
   * API (still on v5): https://www.clarin.si/repository/rest
+  * OAI-PMH: https://www.clarin.si/repository/oai/request?verb=ListIdentifiers&metadataPrefix=oai_dc
