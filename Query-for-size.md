@@ -4,7 +4,26 @@ For LLMs4EU WP2's dashboard the was question was raised how to get access to the
 
 # Solution via VLO API
 
-(add details)
+Flattening of data in the VLO ingestion and mapping process restricts the usefulness of the information that can effectively be collected from the API. Example snippet:
+
+```json
+{
+   "...",
+
+   "size": [
+       "22290", "3273369"
+   ],
+   "sizeUnit": [
+       "entries", "multiWordUnits"
+   ]
+
+   "..."
+}
+```
+
+The exact information, structuring and vocabularies used may differ strongly from centre to centre.
+
+Full examples of what the API **could** provide without major adaptations to the software components themselves can be found at https://github.com/clarin-eric/llms4eu-doc/wiki/VLO-API-response-mockups-including-size-information
 
 # Solution via DSpace API
 Example query to select all items with the metadata field local.lds.export  and the value yes :
