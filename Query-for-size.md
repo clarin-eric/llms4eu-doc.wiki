@@ -58,8 +58,13 @@ curl https://lindat.mff.cuni.cz/repository/server/api/discover/search/objects\?d
 
 ## Relevant CLARIN-DSpace repositories (in the LLMS4EU context)
 
-* LINDAT-CLARIAH/CZ: https://lindat.mff.cuni.cz/repository/home
-* CLARIN-PL: https://clarin-pl.eu/dspace/home
-* ILC4CLARIN: https://dspace-clarin-it.ilc.cnr.it/
-* CLARIN-HR: https://repository.clarin.hr/home
-* CLARIN.SI: (still on v5): https://www.clarin.si/repository/xmlui/
+* [LINDAT-CLARIAH/CZ](https://lindat.mff.cuni.cz/repository/home)
+  * API: https://lindat.mff.cuni.cz/repository/server/api
+* [CLARIN-PL](https://clarin-pl.eu/dspace/home): 
+  * API: https://clarin-pl.eu/dspace/home
+* [ILC4CLARIN](https://dspace-clarin-it.ilc.cnr.it/home)
+  * API: https://dspace-clarin-it.ilc.cnr.it/server/api
+* [CLARIN-HR](https://repository.clarin.hr/home)
+  * API: https://repository.clarin.hr/server/api
+* [CLARIN.SI](https://www.clarin.si/repository/xmlui/)
+  * API (still on v5): https://www.clarin.si/repository/rest
